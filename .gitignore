@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.wanheqi-bridge/
+.wanheqi-backups/
+config.json
+audit.log
