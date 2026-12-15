@@ -11,6 +11,8 @@ No telemetry. A few hundred lines you can read end to end.
 
 纯 Python 3.10+ 标准库，零第三方依赖，无遥测，代码几百行，可逐行审查。
 
+![Wanheqi Bridge architecture: Muse reaches one whitelisted folder on your Windows PC through your Tailscale private network](docs/images/architecture.svg)
+
 ## Why
 
 Muse runs on a cloud computer, so it cannot touch files on your PC.
